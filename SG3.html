@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile & To-Do List - Aziz</title>
+    <link rel="stylesheet" href="SG3.css">
+</head>
+<body>
+
+    <div class="card">
+        <div class="profile-img">
+            <img src="FotoProfil.jpeg" alt="Foto Profil">
+        </div>
+
+        <div class="info">
+            <h1>Mohammad Abdul Aziz</h1>
+            <h3>D3 RPLA</h3>
+            <p class="faculty">Fakultas Ilmu Terapan</p>
+            
+            <div class="hobi">
+                <span>Hobi: Bermain Game Online & Membaca Novel dan Komik Fiksi</span>
+            </div>
+
+            <p class="about">
+                Halo! Saya Mahasiswa Telkom University yang sangat tertarik dengan dunia Pemrograman dan teknologi.
+                Di waktu luang, saya suka bermain game online dan membaca novel serta komik fiksi.
+                Saya berharap dapat terus belajar dan berkembang di bidang ini.
+            </p>
+        </div>
+
+        <hr class="separator">
+
+        <div class="todo-section">
+            <h4>Tugas Study Group #3</h4>
+            
+            <div class="input-group">
+                <input type="text" id="todo-input" placeholder="Tambah tugas baru...">
+                <button class="btn-add" onclick="addTodo()">Tambah</button>
+            </div>
+
+            <div class="filter-group">
+                <button class="btn-filter" onclick="sortTasks('asc')">Urutan ID Asc</button>
+                <button class="btn-filter" onclick="sortTasks('desc')">Urutan ID Desc</button>
+            </div>
+
+            <ul id="todo-list">
+                </ul>
+        </div>
+    </div>
+
+    <script src="SG3.js"></script>
+</body>
+</html>
